@@ -1,0 +1,27 @@
+﻿@using Performance.EN
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+
+@model List<StressResult>
+
+<table class="table">
+    <tr>
+        <th>Tecnología</th>
+        <th>Iteraciones</th>
+        <th>Total ms</th>
+        <th>Promedio ms</th>
+    </tr>
+    @foreach (var r in Model)
+    {
+        <tr>
+            <td>@r.Tecnologia</td>
+            <td>@r.Iteraciones</td>
+            <td>@r.TiempoTotalMs</td>
+            <td>@r.PromedioMs</td>
+        </tr>
+    }
+</table>
+
+@{
+}

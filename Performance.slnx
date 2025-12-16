@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Performance.BL/Performance.BL.csproj" />
+  <Project Path="Performance.DAL/Performance.DAL.csproj" />
+  <Project Path="Performance.EN/Performance.EN.csproj" />
+  <Project Path="Performance.UI.Web/Performance.UI.Web.csproj" />
+</Solution>
